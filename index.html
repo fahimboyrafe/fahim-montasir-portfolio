@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fahim Montasir — Dev With AI. Promoting Engineering.</title>
+  <meta
+    name="description"
+    content="Fahim Montasir — Independent developer and AI enthusiast exploring software development, artificial intelligence, and engineering to turn ideas into meaningful digital experiences."
+  />
+  <meta
+    name="keywords"
+    content="Fahim Montasir, Developer, AI Engineering, Flutter, Cloudflare, Portfolio, Web Development"
+  />
+  <meta name="author" content="Fahim Montasir" />
+  <meta name="theme-color" content="#050608" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fahim Montasir — Dev With AI. Promoting Engineering." />
+  <meta
+    property="og:description"
+    content="Ideas are everywhere. I build them. Turning imagination into innovation through code, AI, and engineering."
+  />
+  <meta property="og:image" content="assets/project-ai.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fahim Montasir — Personal Digital Experience" />
+  <meta
+    name="twitter:description"
+    content="Turning imagination into innovation through code, AI, and engineering."
+  />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    document.documentElement.classList.remove('no-js');
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Loading Hairline Bar -->
+  <div class="top-loader" id="preloader" aria-hidden="true"></div>
+
+  <!-- Ambient Coordinate Grid & Subtle Lighting -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--blue"></div>
+    <div class="ambient-orb ambient-orb--violet"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-wordmark" aria-label="Fahim Montasir Home">
+        <span class="brand-monogram" aria-hidden="true"></span>
+        <span>FAHIM MONTASIR</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active" data-nav="home">Home</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#expertise" class="nav-link" data-nav="expertise">Expertise</a>
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="availability-pill" title="Current availability status">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <span>OPEN TO IDEAS &amp; COLLABORATION</span>
+        </div>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <nav class="mobile-drawer__panel" aria-label="Mobile navigation">
+      <div class="mobile-drawer__head">
+        <span class="mono-label">NAVIGATION</span>
+        <button type="button" class="icon-close-btn" data-close-drawer aria-label="Close menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile-drawer__links">
+        <a href="#home" class="mobile-nav-link" data-nav="home" data-close-drawer><span>00</span>Home</a>
+        <a href="#about" class="mobile-nav-link" data-nav="about" data-close-drawer><span>01</span>About</a>
+        <a href="#expertise" class="mobile-nav-link" data-nav="expertise" data-close-drawer><span>02</span>Expertise</a>
+        <a href="#projects" class="mobile-nav-link" data-nav="projects" data-close-drawer><span>03</span>Projects</a>
+        <a href="#contact" class="mobile-nav-link" data-nav="contact" data-close-drawer><span>04</span>Contact</a>
+      </div>
+
+      <div class="mobile-drawer__foot">
+        <div class="availability-pill availability-pill--drawer">
+          <span class="availability-dot" aria-hidden="true"></span>
+          <span>OPEN TO IDEAS &amp; COLLABORATION</span>
+        </div>
+        <a
+          href="https://wa.me/8801992222740?text=Hey%20Fahim!%20I%20have%20an%20idea%20I%27d%20love%20to%20discuss%20with%20you.%20Let%27s%20have%20a%20coffee!"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-full"
+        >
+          <span>&#9749; LET'S HAVE A COFFEE</span>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- 03. HERO SECTION -->
+    <section class="hero section" id="home" data-section="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal-hero">
+            <span class="mono-label">INDEPENDENT DEVELOPER &middot; AI ENTHUSIAST</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            <span class="hero-title__line">DEV WITH AI.</span>
+            <span class="hero-title__line hero-title__line--accent">PROMOTING ENGINEERING.</span>
+          </h1>
+
+          <div class="hero-subhead reveal-hero">
+            <p class="hero-statement">
+              Ideas are everywhere.
+              <span class="hero-statement__dynamic" id="hero-rotating-text">I build them.</span>
+            </p>
+            <p class="hero-description">
+              Exploring technology, engineering possibilities, and building meaningful digital experiences with AI.
+            </p>
+          </div>
+
+          <div class="hero-actions reveal-hero">
+            <a href="#projects" class="btn btn-primary">
+              <span>EXPLORE MY WORLD</span>
+              <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>LET'S TALK</span>
+              <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+
+          <div class="hero-philosophy reveal-hero">
+            <span class="philosophy-divider" aria-hidden="true"></span>
+            <p class="mono-note">
+              &ldquo;Turning imagination into innovation through code, AI, and engineering.&rdquo;
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-hero" aria-hidden="true">
+          <div class="orbital-frame" data-parallax="0.06">
+            <canvas id="hero-orbital-canvas"></canvas>
+            <div class="orbital-hud orbital-hud--top">
+              <span class="mono-micro">SYS // ARCHITECTURE</span>
+              <span class="mono-micro mono-micro--accent">ACTIVE</span>
+            </div>
+            <div class="orbital-hud orbital-hud--bottom">
+              <span class="mono-micro">VECTOR FIELD</span>
+              <span class="mono-micro" id="orbital-coords">X: 00.00 &middot; Y: 00.00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About section">
+        <span class="mono-micro">SCROLL TO EXPLORE</span>
+        <span class="scroll-cue__line"><span></span></span>
+      </a>
+    </section>
+
+    <!-- 04. ABOUT ME -->
+    <section class="section about-section" id="about" data-section="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">01 / ABOUT</span>
+          <h2 class="section-title">Curiosity drives everything I build.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-paragraph">
+              Hey, I'm <strong>Fahim Montasir</strong>.
+            </p>
+            <p>
+              I'm a developer, technology enthusiast, and engineering-minded creator passionate about building things that make a difference.
+            </p>
+            <p>
+              I explore the intersection of software development, artificial intelligence, and engineering to transform ambitious ideas into meaningful digital experiences.
+            </p>
+            <p>
+              From mobile applications and backend architecture to automation and experimental projects, I enjoy learning how things work and discovering what can be built next.
+            </p>
+            <p>
+              For me, development isn't just about writing code. It's about solving problems, exploring possibilities, and creating something that didn't exist before.
+            </p>
+
+            <blockquote class="about-callout">
+              &ldquo;Think beyond limitations. Build beyond imagination.&rdquo;
+            </blockquote>
+          </div>
+
+          <div class="about-identity-col reveal">
+            <div class="portrait-card glass-panel">
+              <div class="portrait-frame" id="portrait-frame">
+                <div class="portrait-placeholder" id="portrait-placeholder">
+                  <div class="portrait-reticle" aria-hidden="true">
+                    <svg viewBox="0 0 120 120" fill="none">
+                      <circle cx="60" cy="44" r="20" stroke="currentColor" stroke-width="1.5" />
+                      <path d="M24 104c4-20 18-30 36-30s32 10 36 30" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                  </div>
+                  <span class="mono-micro">PORTRAIT PLACEHOLDER</span>
+                  <span class="portrait-hint">Set <code>profile.portraitImage</code> in <code>js/site-config.js</code></span>
+                </div>
+              </div>
+
+              <div class="identity-panel">
+                <div class="identity-row">
+                  <span class="mono-micro">IDENTITY</span>
+                  <span>Fahim Montasir</span>
+                </div>
+                <div class="identity-row">
+                  <span class="mono-micro">FOCUS</span>
+                  <span>Code &middot; AI &middot; Engineering</span>
+                </div>
+                <div class="identity-row">
+                  <span class="mono-micro">ETHOS</span>
+                  <span>Explore &middot; Experiment &middot; Create</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="what-if-quote">
+              &ldquo;I believe every great creation begins with a simple question: <span>What if?</span>&rdquo;
+            </p>
+          </div>
+        </div>
+
+        <!-- Three Principles -->
+        <div class="principles-grid">
+          <article class="principle-card glass-panel reveal">
+            <div class="principle-head">
+              <span class="mono-label">01 &mdash; EXPLORE</span>
+              <span class="principle-index" aria-hidden="true">&#8599;</span>
+            </div>
+            <h3>Always Curious</h3>
+            <p>Always curious about new technologies and possibilities.</p>
+          </article>
+
+          <article class="principle-card glass-panel reveal">
+            <div class="principle-head">
+              <span class="mono-label">02 &mdash; EXPERIMENT</span>
+              <span class="principle-index" aria-hidden="true">&#9670;</span>
+            </div>
+            <h3>Hands-On Discovery</h3>
+            <p>Learn by building, testing, and understanding.</p>
+          </article>
+
+          <article class="principle-card glass-panel reveal">
+            <div class="principle-head">
+              <span class="mono-label">03 &mdash; CREATE</span>
+              <span class="principle-index" aria-hidden="true">&rarr;</span>
+            </div>
+            <h3>Ship Meaningful Work</h3>
+            <p>Turn concepts into useful digital experiences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. TECHNOLOGY & EXPERTISE -->
+    <section class="section tech-section" id="expertise" data-section="expertise">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-label">02 / TECHNOLOGY</span>
+            <h2 class="section-title">Tools are my playground.</h2>
+          </div>
+          <p class="section-subtitle">
+            Technologies and workflows I work with to take ideas from raw prototypes to full digital products.
+          </p>
+        </div>
+
+        <div class="tech-grid">
+          <!-- Mobile Development -->
+          <section class="tech-category glass-panel reveal" aria-labelledby="cat-mobile">
+            <div class="tech-category__head">
+              <h3 id="cat-mobile" class="mono-label">MOBILE DEVELOPMENT</h3>
+              <span class="tech-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                  <path d="M11 18h2" />
+                </svg>
+              </span>
+            </div>
+            <ul class="tech-items">
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M13 3L4 12l3 3L19 3h-6zM13 13l-4 4 4 4h6l-4-4 4-4h-6z" />
+                  </svg>
+                </span>
+                <span>Flutter</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M6 4h9l5 5v9H9l-5-5V4h2z" />
+                    <path d="M6 4l14 14" />
+                  </svg>
+                </span>
+                <span>Dart</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Backend & Database -->
+          <section class="tech-category glass-panel reveal" aria-labelledby="cat-backend">
+            <div class="tech-category__head">
+              <h3 id="cat-backend" class="mono-label">BACKEND &amp; DATABASE</h3>
+              <span class="tech-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <ellipse cx="12" cy="5" rx="8" ry="3" />
+                  <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                  <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
+                </svg>
+              </span>
+            </div>
+            <ul class="tech-items">
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M5 17L9 4l4 7 4-4 2 10-7 4-7-4z" />
+                  </svg>
+                </span>
+                <span>Firebase</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M12 3l8 4v5l-8 4-8-4V7l8-4z" />
+                    <path d="M4 12l8 4 8-4M4 16l8 4 8-4" />
+                  </svg>
+                </span>
+                <span>Cloud Firestore</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M7 8l-4 4 4 4M17 8l4 4-4 4M14 4l-4 16" />
+                  </svg>
+                </span>
+                <span>REST APIs</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Web Development -->
+          <section class="tech-category glass-panel reveal" aria-labelledby="cat-web">
+            <div class="tech-category__head">
+              <h3 id="cat-web" class="mono-label">WEB DEVELOPMENT</h3>
+              <span class="tech-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18M12 3a13 13 0 010 18M12 3a13 13 0 000 18" />
+                </svg>
+              </span>
+            </div>
+            <ul class="tech-items">
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 4l1.5 14L12 20l6.5-2L20 4H4z" />
+                    <path d="M8 9h8M8.5 13h7" />
+                  </svg>
+                </span>
+                <span>HTML</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="4" y="4" width="16" height="16" rx="3" />
+                    <path d="M9 9h6v6H9z" />
+                  </svg>
+                </span>
+                <span>CSS</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M13 3L6 13h6l-1 8 7-10h-6l1-8z" />
+                  </svg>
+                </span>
+                <span>JavaScript</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- Cloud & Infrastructure -->
+          <section class="tech-category glass-panel reveal" aria-labelledby="cat-cloud">
+            <div class="tech-category__head">
+              <h3 id="cat-cloud" class="mono-label">CLOUD &amp; INFRASTRUCTURE</h3>
+              <span class="tech-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M7 18h10a4 4 0 00.7-7.93A5.5 5.5 0 007.2 8.4 4.5 4.5 0 007 18z" />
+                </svg>
+              </span>
+            </div>
+            <ul class="tech-items">
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M6 16h12a3.5 3.5 0 00.5-6.95A4.8 4.8 0 009.2 8 3.8 3.8 0 006 16z" />
+                  </svg>
+                </span>
+                <span>Cloudflare</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <circle cx="6" cy="6" r="2.2" />
+                    <circle cx="18" cy="8" r="2.2" />
+                    <circle cx="6" cy="18" r="2.2" />
+                    <path d="M6 8.2v7.6M8.2 6h5a4 4 0 014 4" />
+                  </svg>
+                </span>
+                <span>Git</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M12 3a9 9 0 00-2.85 17.54c.45.08.62-.2.62-.44v-1.56c-2.5.54-3.03-1.2-3.03-1.2-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.9.06 1.38.93 1.38.93.8 1.38 2.1.98 2.62.75.08-.58.31-.98.57-1.2-2-.23-4.1-1-4.1-4.44 0-.98.35-1.78.93-2.4-.09-.23-.4-1.15.09-2.4 0 0 .76-.24 2.48.92a8.6 8.6 0 014.52 0c1.72-1.16 2.48-.92 2.48-.92.49 1.25.18 2.17.09 2.4.58.62.93 1.42.93 2.4 0 3.45-2.1 4.2-4.11 4.43.32.28.61.82.61 1.66v2.46c0 .24.16.52.62.43A9 9 0 0012 3z" />
+                  </svg>
+                </span>
+                <span>GitHub</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- AI & Workflow -->
+          <section class="tech-category tech-category--wide glass-panel reveal" aria-labelledby="cat-ai">
+            <div class="tech-category__head">
+              <h3 id="cat-ai" class="mono-label">AI &amp; WORKFLOW</h3>
+              <span class="tech-glyph" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 2l2.2 5.8L20 10l-5.8 2.2L12 18l-2.2-5.8L4 10l5.8-2.2L12 2z" />
+                </svg>
+              </span>
+            </div>
+            <ul class="tech-items tech-items--wide">
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M12 3v3M12 18v3M3 12h3M18 12h3M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M17.7 6.3l-2.1 2.1M8.4 15.6l-2.1 2.1" />
+                    <circle cx="12" cy="12" r="3.5" />
+                  </svg>
+                </span>
+                <span>AI-assisted development</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M8 10l-2 2 2 2M16 10l2 2-2 2M13 9l-2 6" />
+                  </svg>
+                </span>
+                <span>AI coding tools</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 12a8 8 0 0114.9-4M20 12a8 8 0 01-14.9 4" />
+                    <path d="M19 4v4h-4M5 20v-4h4" />
+                  </svg>
+                </span>
+                <span>Automation</span>
+              </li>
+              <li class="tech-chip">
+                <span class="tech-chip__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M4 6h16M4 12h10M4 18h14" />
+                    <circle cx="18" cy="12" r="2.2" />
+                  </svg>
+                </span>
+                <span>Prompt engineering</span>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. PROJECTS -->
+    <section class="section projects-section" id="projects" data-section="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-label">03 / SELECTED WORK</span>
+            <h2 class="section-title">From imagination to implementation.</h2>
+          </div>
+          <p class="section-subtitle">
+            Editable showcase slots structured for real releases&mdash;customize entries, screenshots, and links in
+            <code>js/site-config.js</code>.
+          </p>
+        </div>
+
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="All">All</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="Mobile Applications">Mobile Applications</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="AI & Automation">AI &amp; Automation</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="Backend Systems">Backend Systems</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="Experimental Engineering">Experimental Engineering</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 07. ENGINEERING MINDSET -->
+    <section class="section mindset-section" id="mindset" data-section="mindset">
+      <div class="container mindset-layout">
+        <div class="mindset-copy reveal">
+          <span class="section-label">SYSTEM ARCHITECTURE</span>
+          <h2 class="section-title">More than code.<br />A mindset.</h2>
+          <p class="mindset-description">
+            I'm interested in understanding how technology works beyond the screen. Software, systems, hardware, and engineering all share one thing: the power to turn ideas into reality.
+          </p>
+
+          <div class="mindset-pillars" role="tablist" aria-label="Engineering pillars">
+            <button type="button" class="pillar-btn is-active" data-pillar="software">
+              <span class="mono-micro">01</span>
+              <strong>Software</strong>
+            </button>
+            <button type="button" class="pillar-btn" data-pillar="ai">
+              <span class="mono-micro">02</span>
+              <strong>Artificial Intelligence</strong>
+            </button>
+            <button type="button" class="pillar-btn" data-pillar="engineering">
+              <span class="mono-micro">03</span>
+              <strong>Engineering</strong>
+            </button>
+            <button type="button" class="pillar-btn" data-pillar="innovation">
+              <span class="mono-micro">04</span>
+              <strong>Innovation</strong>
+            </button>
+          </div>
+        </div>
+
+        <div class="mindset-visual glass-panel reveal">
+          <svg class="mindset-diagram" viewBox="0 0 440 340" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="edgeBlue" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="100%" stop-color="#8B5CF6" />
+              </linearGradient>
+            </defs>
+            <circle cx="220" cy="170" r="118" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 6" />
+            <circle cx="220" cy="170" r="68" stroke="rgba(56,189,248,0.22)" />
+
+            <line x1="120" y1="88" x2="220" y2="170" class="diagram-edge" data-edge="software" />
+            <line x1="320" y1="88" x2="220" y2="170" class="diagram-edge" data-edge="ai" />
+            <line x1="120" y1="252" x2="220" y2="170" class="diagram-edge" data-edge="engineering" />
+            <line x1="320" y1="252" x2="220" y2="170" class="diagram-edge" data-edge="innovation" />
+            <line x1="120" y1="88" x2="320" y2="88" stroke="rgba(255,255,255,0.07)" />
+            <line x1="120" y1="252" x2="320" y2="252" stroke="rgba(255,255,255,0.07)" />
+
+            <g class="diagram-node is-active" data-node="software">
+              <rect x="64" y="64" width="112" height="44" rx="10" />
+              <text x="120" y="91" text-anchor="middle">SOFTWARE</text>
+            </g>
+            <g class="diagram-node" data-node="ai">
+              <rect x="264" y="64" width="112" height="44" rx="10" />
+              <text x="320" y="91" text-anchor="middle">AI SYSTEMS</text>
+            </g>
+            <g class="diagram-node" data-node="engineering">
+              <rect x="64" y="232" width="112" height="44" rx="10" />
+              <text x="120" y="259" text-anchor="middle">ENGINEERING</text>
+            </g>
+            <g class="diagram-node" data-node="innovation">
+              <rect x="264" y="232" width="112" height="44" rx="10" />
+              <text x="320" y="259" text-anchor="middle">INNOVATION</text>
+            </g>
+
+            <circle cx="220" cy="170" r="24" fill="#0B0E15" stroke="url(#edgeBlue)" stroke-width="1.8" />
+            <text x="220" y="174" text-anchor="middle" class="diagram-core">IDEA</text>
+          </svg>
+
+          <div class="mindset-readout" id="mindset-readout">
+            <span class="mono-micro mono-micro--accent">ACTIVE FOCUS // SOFTWARE</span>
+            <p>Architecting clean applications, interfaces, and reliable systems built to scale cleanly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08. PERSONAL STATEMENT -->
+    <section class="statement-section" aria-label="Personal manifesto">
+      <div class="statement-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="statement-inner reveal">
+          <span class="mono-label">PERSONAL PHILOSOPHY</span>
+          <h2 class="statement-display">
+            <span>I DON'T JUST WANT TO USE THE FUTURE.</span>
+            <span class="statement-display__accent">I WANT TO BUILD IT.</span>
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09. LET'S HAVE A COFFEE — CONTACT -->
+    <section class="section contact-section" id="contact" data-section="contact">
+      <div class="container">
+        <div class="contact-card glass-panel reveal">
+          <div class="contact-main">
+            <span class="section-label">04 / LET'S CONNECT</span>
+            <h2 class="contact-title">Have an idea?<br />Let's make it real.</h2>
+            <p class="contact-copy">
+              Want to build an application, explore an AI-powered idea, develop a platform, or experiment with something completely different?
+            </p>
+            <p class="contact-copy">
+              I'm always interested in good ideas and interesting conversations.
+            </p>
+            <p class="contact-copy">
+              If you want to build anything, let's have a coffee and talk about it.
+            </p>
+
+            <div class="contact-cta-row">
+              <a
+                href="https://wa.me/8801992222740?text=Hey%20Fahim!%20I%20have%20an%20idea%20I%27d%20love%20to%20discuss%20with%20you.%20Let%27s%20have%20a%20coffee!"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-coffee"
+                id="whatsapp-cta"
+              >
+                <span>&#9749; LET'S HAVE A COFFEE</span>
+                <span class="btn-arrow" aria-hidden="true">&#8599;</span>
+              </a>
+              <div class="whatsapp-meta">
+                <span class="mono-micro">WHATSAPP DIRECT</span>
+                <a
+                  href="https://wa.me/8801992222740?text=Hey%20Fahim!%20I%20have%20an%20idea%20I%27d%20love%20to%20discuss%20with%20you.%20Let%27s%20have%20a%20coffee!"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="whatsapp-number"
+                >+8801992222740</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="contact-channels" aria-label="Social and direct contact channels">
+            <span class="mono-label">CHANNELS &amp; LINKS</span>
+            <div class="channels-list" id="contact-channels-list">
+              <a
+                href="https://wa.me/8801992222740?text=Hey%20Fahim!%20I%20have%20an%20idea%20I%27d%20love%20to%20discuss%20with%20you.%20Let%27s%20have%20a%20coffee!"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="channel-row"
+              >
+                <div>
+                  <span class="channel-name">WhatsApp</span>
+                  <span class="channel-sub">+8801992222740</span>
+                </div>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a href="#contact" class="channel-row" data-social="github">
+                <div>
+                  <span class="channel-name">GitHub</span>
+                  <span class="channel-sub" data-social-sub="github">Editable link in js/site-config.js</span>
+                </div>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a href="#contact" class="channel-row" data-social="facebook">
+                <div>
+                  <span class="channel-name">Facebook</span>
+                  <span class="channel-sub" data-social-sub="facebook">Editable link in js/site-config.js</span>
+                </div>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a href="#contact" class="channel-row" data-social="instagram">
+                <div>
+                  <span class="channel-name">Instagram</span>
+                  <span class="channel-sub" data-social-sub="instagram">Editable link in js/site-config.js</span>
+                </div>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a href="#contact" class="channel-row" data-social="email">
+                <div>
+                  <span class="channel-name">Email</span>
+                  <span class="channel-sub" data-social-sub="email">Editable email in js/site-config.js</span>
+                </div>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-wordmark">FAHIM MONTASIR</span>
+        <p class="footer-tagline">Designed with curiosity. Built with AI. Driven by engineering.</p>
+      </div>
+
+      <div class="footer-links-group">
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="footer-socials">
+          <a href="#contact" data-social="github">GitHub</a>
+          <a href="#contact" data-social="facebook">Facebook</a>
+          <a href="#contact" data-social="instagram">Instagram</a>
+          <a
+            href="https://wa.me/8801992222740?text=Hey%20Fahim!%20I%20have%20an%20idea%20I%27d%20love%20to%20discuss%20with%20you.%20Let%27s%20have%20a%20coffee!"
+            target="_blank"
+            rel="noopener noreferrer"
+          >WhatsApp</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Fahim Montasir. All rights reserved.</p>
+      <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <span>BACK TO TOP</span>
+        <span aria-hidden="true">&uarr;</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog glass-panel">
+      <div class="modal-head">
+        <span class="mono-label" id="modal-category">CATEGORY</span>
+        <button type="button" class="icon-close-btn" id="modal-close" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-preview">
+        <img id="modal-image" src="assets/project-mobile.svg" alt="" />
+      </div>
+      <h3 id="modal-title" class="modal-title">Project Title</h3>
+      <p id="modal-overview" class="modal-overview"></p>
+      <div class="modal-stack" id="modal-stack"></div>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <!-- Non-intrusive notice toast for editable placeholder links -->
+  <div class="site-toast" id="site-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

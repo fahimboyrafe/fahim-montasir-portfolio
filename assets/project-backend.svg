@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#090B10"/>
+  <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+  <circle cx="400" cy="250" r="170" fill="url(#bglow)" fill-opacity="0.20"/>
+  <rect x="170" y="120" width="460" height="72" rx="12" fill="#0F131C" stroke="rgba(56,189,248,0.4)"/>
+  <rect x="170" y="214" width="460" height="72" rx="12" fill="#0F131C" stroke="rgba(255,255,255,0.16)"/>
+  <rect x="170" y="308" width="460" height="72" rx="12" fill="#0F131C" stroke="rgba(139,92,246,0.4)"/>
+  <circle cx="212" cy="156" r="8" fill="#38BDF8"/>
+  <circle cx="212" cy="250" r="8" fill="#94A3B8"/>
+  <circle cx="212" cy="344" r="8" fill="#8B5CF6"/>
+  <path d="M245 156H520M245 250H460M245 344H560" stroke="rgba(226,232,240,0.45)" stroke-width="3" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="bglow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 250) scale(170)">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
